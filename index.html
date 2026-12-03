@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Online Course Enrollment Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Online Course Enrollment Management System</h1>
+  <p class="sub">Pick a department to see its students, then pick a course to see enrollment numbers.</p>
+
+  <section class="panel">
+    <div class="controls">
+      <label>Department
+        <select id="deptSelect"></select>
+      </label>
+      <label>Course
+        <select id="courseSelect"></select>
+      </label>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Student records</h2>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>Name</th><th>Roll No.</th><th>Course</th><th>Department</th><th>Status</th></tr>
+        </thead>
+        <tbody id="recordsBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Summary</h2>
+    <ul class="out" id="summary"></ul>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
